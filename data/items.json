@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra‑Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199
+  },
+  {
+    "id": 6,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 79
+  },
+  {
+    "id": 7,
+    "name": "Wireless Keyboard",
+    "category": "Electronics",
+    "price": 199
+  },
+  {
+    "id": 8,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 299
+  },
+  {
+    "id": 9,
+    "name": "Smartwatch",
+    "category": "Electronics",
+    "price": 499
+  },
+  {
+    "id": 10,
+    "name": "4K Action Camera",
+    "category": "Electronics",
+    "price": 599
+  },
+  {
+    "id": 11,
+    "name": "Gaming Console",
+    "category": "Electronics",
+    "price": 499
+  },
+  {
+    "id": 12,
+    "name": "VR Headset",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 13,
+    "name": "Digital Camera",
+    "category": "Electronics",
+    "price": 899
+  },
+  {
+    "id": 14,
+    "name": "Smart Home Hub",
+    "category": "Electronics",
+    "price": 149
+  },
+  {
+    "id": 15,
+    "name": "Robot Vacuum Cleaner",
+    "category": "Home Appliances",
+    "price": 699
+  },
+  {
+    "id": 16,
+    "name": "Smart Thermostat",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 17,
+    "name": "Wireless Charger",
+    "category": "Electronics",
+    "price": 79
+  },
+  {
+    "id": 18,
+    "name": "Wireless Mouse Pad",
+    "category": "Electronics",
+    "price": 49
+  },
+  {
+    "id": 19,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 199
+  },
+  {
+    "id": 20,
+    "name": "Portable Power Bank",
+    "category": "Electronics",
+    "price": 99
+  },
+  {
+    "id": 21,
+    "name": "Wireless Keyboard",
+    "category": "Electronics",
+    "price": 199
+  },
+  {
+    "id": 22,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 79
+  },
+  {
+    "id": 23,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 299
+  },
+  {
+    "name": "cositas",
+    "category": "ddd",
+    "price": 333,
+    "id": 1785842084871
+  },
+  {
+    "name": "j8iuan",
+    "category": "ddd",
+    "price": 300,
+    "id": 1785844360188
+  }
+]
